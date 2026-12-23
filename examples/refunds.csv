@@ -1,0 +1,6 @@
+refund_id,order_id,customer_name,phone,reason,requested_at,promised_by,paid_amount,amount_due,amount_refunded,paid_channel,refund_channel,status,refunded_at,refund_trx,reject_reason
+R-101,ORD-9001,Rahim Uddin,01711000001,damaged_item,2026-12-01,,1250,1250,0,bkash,bkash,pending,,
+R-102,ORD-9002,Fatema Begum,01822000002,unable_to_supply,2026-12-20,,850,850,850,nagad,nagad,completed,2026-12-22,NGD1001,
+R-103,ORD-9003,Karim Sheikh,01933000003,wrong_size,2026-12-18,,2000,2000,1200,bkash,bkash,completed,2026-12-21,BKX2002,
+R-104,ORD-9004,Nusrat Jahan,01644000004,late_delivery,2026-12-22,,640,640,0,bkash,nagad,approved,,
+R-105,ORD-9005,Arif Chowdhury,01555000005,changed_mind,2026-12-15,,3000,3000,3000,bank,bank,completed,2026-12-20,BNK3003,
