@@ -1,0 +1,16 @@
+[build-system]
+requires=["setuptools>=61"]
+build-backend="setuptools.build_meta"
+[project]
+name="refund-clock-guard"
+version="0.1.0"
+description="Audit F-commerce refund promises against your own deadlines: overdue, partial, channel mismatch, duplicate TrxID."
+readme="README.md"
+requires-python=">=3.9"
+license={text="MIT"}
+authors=[{name="Abu Samet Ibna Haque"}]
+dependencies=[]
+[project.scripts]
+refund-clock-guard="refund_clock_guard.cli:main"
+[tool.setuptools.packages.find]
+include=["refund_clock_guard*"]
